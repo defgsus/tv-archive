@@ -30,29 +30,29 @@ Each entry looks like this:
 
 ## Statistics
 
-**211** channels, **5,863,320** programs, **4,063,491** hours playtime between **2023-01-17** and **2026-12-17**
+**211** channels, **5,869,174** programs, **4,067,638** hours playtime between **2023-01-17** and **2026-12-18**
 
 
 ### playtime per genre (top 30)
 
-    1,118,982.3h 27.54% Serie
-    557,580.8h   13.72% Magazin
-    534,804.3h   13.16% Dokumentation
-    381,525.2h   9.39%  Spielfilm
-    332,828.2h   8.19%  Show
-    331,207.2h   8.15%  Sport
-    289,964.0h   7.14%  Werbung
-    214,990.1h   5.29%  Nachrichten
-    86,651.7h    2.13%  Musik
-    77,533.4h    1.91%  Reportage
-    45,483.2h    1.12%  Verschiedenes
-    24,026.0h    0.59%  Wetter
+    1,120,231.8h 27.54% Serie
+    558,086.2h   13.72% Magazin
+    535,382.1h   13.16% Dokumentation
+    381,905.5h   9.39%  Spielfilm
+    333,160.8h   8.19%  Show
+    331,645.0h   8.15%  Sport
+    290,176.8h   7.13%  Werbung
+    215,203.2h   5.29%  Nachrichten
+    86,726.4h    2.13%  Musik
+    77,606.6h    1.91%  Reportage
+    45,520.6h    1.12%  Verschiedenes
+    24,044.7h    0.59%  Wetter
     11,167.4h    0.27%  Programmende
-    10,844.6h    0.27%  Bericht
-    9,827.1h     0.24%  Event
+    10,859.6h    0.27%  Bericht
+    9,832.5h     0.24%  Event
     9,515.0h     0.23%  E-Sport
-    9,020.5h     0.22%  Videoclip
-    7,472.2h     0.18%  Kurzfilm
+    9,032.7h     0.22%  Videoclip
+    7,472.7h     0.18%  Kurzfilm
     3,541.9h     0.09%  *unknown*
     2,045.6h     0.05%  Verkaufsshow
     353.9h       0.01%  Eishockey
